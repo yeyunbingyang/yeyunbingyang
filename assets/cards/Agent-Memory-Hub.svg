@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 204" width="584" height="204" role="img" aria-label="Agent-Memory-Hub">
+  <defs>
+    <linearGradient id="Agent_Memory_Hub_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#353c4c" />
+      <stop offset="36%" stop-color="#191d27" />
+      <stop offset="72%" stop-color="#101219" />
+      <stop offset="100%" stop-color="#2a303e" />
+    </linearGradient>
+    <radialGradient id="Agent_Memory_Hub_hub" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#454e61" />
+      <stop offset="65%" stop-color="#181b24" />
+      <stop offset="100%" stop-color="#0b0d12" />
+    </radialGradient>
+    <radialGradient id="Agent_Memory_Hub_ruby" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#ff8a93" />
+      <stop offset="45%" stop-color="#ff1e2d" />
+      <stop offset="100%" stop-color="#3b060a" />
+    </radialGradient>
+    <pattern id="pat_Agent_Memory_Hub" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <rect width="12" height="12" fill="#0b0d13" />
+      <rect width="2.5" height="12" fill="#13161f" />
+    </pattern>
+    <linearGradient id="fr_Agent_Memory_Hub" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#363d4f" />
+      <stop offset="50%" stop-color="#14171f" />
+      <stop offset="100%" stop-color="#262c3a" />
+    </linearGradient>
+    <linearGradient id="sw_Agent_Memory_Hub" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff1e2d" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ff1e2d" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#ff1e2d" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="cl_Agent_Memory_Hub">
+      <polygon points="0,0 564,0 584,20 584,204 20,204 0,184" />
+    </clipPath>
+    <clipPath id="cli_Agent_Memory_Hub">
+      <polygon points="3,3 562,3 581,22 581,201 22,201 3,182" />
+    </clipPath>
+  </defs>
+  <style>
+    .code { font-family: ui-monospace, Consolas, monospace; font-size: 11px; font-weight: 800; fill: #fff; letter-spacing: 0.8px; }
+    .live { font-family: ui-monospace, Consolas, monospace; font-size: 9.8px; font-weight: 800; fill: #ff5a66; letter-spacing: 0.5px; }
+    .meta-r { font-family: ui-monospace, Consolas, monospace; font-size: 11px; fill: #9099aa; letter-spacing: 0.9px; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 21.5px; font-weight: 800; fill: #f3f5f9; }
+    .desc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #9099aa; }
+    .tag { font-family: ui-monospace, Consolas, monospace; font-size: 10.5px; fill: #ff6b76; }
+    .stat { font-family: ui-monospace, Consolas, monospace; font-size: 11.8px; fill: #f3f5f9; }
+    .cta { font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; font-weight: 700; fill: #ff4a57; letter-spacing: 0.7px; }
+    .sweep { animation: mv 8.5s ease-in-out 0.0s infinite; }
+    .dot { animation: blink 1.6s ease-in-out infinite; }
+    .gm { animation: cw 24s linear infinite; }
+    .gs { animation: ccw 14.400s linear infinite; }
+    @keyframes mv { 0% { transform: translateX(-200px); } 100% { transform: translateX(660px); } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes cw { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes ccw { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @media (prefers-reduced-motion: reduce) { .sweep, .dot, .gm, .gs { animation: none !important; } }
+  </style>
+  <g clip-path="url(#cl_Agent_Memory_Hub)">
+    <rect width="584" height="204" fill="url(#fr_Agent_Memory_Hub)" />
+  </g>
+  <g clip-path="url(#cli_Agent_Memory_Hub)">
+    <rect width="584" height="204" fill="url(#pat_Agent_Memory_Hub)" />
+    <g transform="translate(491.41, 78.65)" opacity="0.42">
+    <g class="gs">
+      <g transform="rotate(-160.333)">
+        <path d="M 14.25 -2.33 L 17.29 -1.91 L 19.80 -1.14 L 19.80 1.14 L 17.29 1.91 L 14.25 2.33 Q 13.61 3.65 13.51 5.10 L 13.51 5.10 L 15.93 6.99 L 17.72 8.91 L 16.58 10.89 L 14.02 10.30 L 11.18 9.15 Q 9.97 9.97 9.15 11.18 L 9.15 11.18 L 10.30 14.02 L 10.89 16.58 L 8.91 17.72 L 6.99 15.93 L 5.10 13.51 Q 3.65 13.61 2.33 14.25 L 2.33 14.25 L 1.91 17.29 L 1.14 19.80 L -1.14 19.80 L -1.91 17.29 L -2.33 14.25 Q -3.65 13.61 -5.10 13.51 L -5.10 13.51 L -6.99 15.93 L -8.91 17.72 L -10.89 16.58 L -10.30 14.02 L -9.15 11.18 Q -9.97 9.97 -11.18 9.15 L -11.18 9.15 L -14.02 10.30 L -16.58 10.89 L -17.72 8.91 L -15.93 6.99 L -13.51 5.10 Q -13.61 3.65 -14.25 2.33 L -14.25 2.33 L -17.29 1.91 L -19.80 1.14 L -19.80 -1.14 L -17.29 -1.91 L -14.25 -2.33 Q -13.61 -3.65 -13.51 -5.10 L -13.51 -5.10 L -15.93 -6.99 L -17.72 -8.91 L -16.58 -10.89 L -14.02 -10.30 L -11.18 -9.15 Q -9.97 -9.97 -9.15 -11.18 L -9.15 -11.18 L -10.30 -14.02 L -10.89 -16.58 L -8.91 -17.72 L -6.99 -15.93 L -5.10 -13.51 Q -3.65 -13.61 -2.33 -14.25 L -2.33 -14.25 L -1.91 -17.29 L -1.14 -19.80 L 1.14 -19.80 L 1.91 -17.29 L 2.33 -14.25 Q 3.65 -13.61 5.10 -13.51 L 5.10 -13.51 L 6.99 -15.93 L 8.91 -17.72 L 10.89 -16.58 L 10.30 -14.02 L 9.15 -11.18 Q 9.97 -9.97 11.18 -9.15 L 11.18 -9.15 L 14.02 -10.30 L 16.58 -10.89 L 17.72 -8.91 L 15.93 -6.99 L 13.51 -5.10 Q 13.61 -3.65 14.25 -2.33 Z" fill="url(#Agent_Memory_Hub_metal)" stroke="#6f7c96" stroke-opacity="0.86" stroke-width="1.0" />
+        
+        <circle r="17.40" fill="none" stroke="#c0cee6" stroke-opacity="0.2" stroke-width="0.7" stroke-dasharray="3 3" />
+        <circle r="12.71" fill="none" stroke="#ff1e2d" stroke-opacity="0.34" stroke-width="0.9" />
+        <path d="M 8.4 0.0 L 12.4 0.0 M 10.0 2.7 L 11.9 3.2 M 7.2 4.2 L 10.7 6.2 M 7.3 7.3 L 8.7 8.7 M 4.2 7.2 L 6.2 10.7 M 2.7 10.0 L 3.2 11.9 M 0.0 8.4 L 0.0 12.4 M -2.7 10.0 L -3.2 11.9 M -4.2 7.2 L -6.2 10.7 M -7.3 7.3 L -8.7 8.7 M -7.2 4.2 L -10.7 6.2 M -10.0 2.7 L -11.9 3.2 M -8.4 0.0 L -12.4 0.0 M -10.0 -2.7 L -11.9 -3.2 M -7.2 -4.2 L -10.7 -6.2 M -7.3 -7.3 L -8.7 -8.7 M -4.2 -7.2 L -6.2 -10.7 M -2.7 -10.0 L -3.2 -11.9 M -0.0 -8.4 L -0.0 -12.4 M 2.7 -10.0 L 3.2 -11.9 M 4.2 -7.2 L 6.2 -10.7 M 7.3 -7.3 L 8.7 -8.7 M 7.2 -4.2 L 10.7 -6.2 M 10.0 -2.7 L 11.9 -3.2" stroke="#c3d2eb" stroke-opacity="0.34" stroke-width="0.65" fill="none" />
+        
+        <circle r="10.00" fill="url(#Agent_Memory_Hub_hub)" stroke="#c3d2ec" stroke-opacity="0.44" stroke-width="0.95" />
+        
+        <circle r="4.80" fill="#08090d" />
+        <circle r="3.00" fill="url(#Agent_Memory_Hub_ruby)" />
+        <circle cx="-0.90" cy="-0.90" r="0.80" fill="#ffffff" fill-opacity="0.75" />
+      </g>
+    </g>
+  </g>
+    <g transform="translate(516.00, 118.00)" opacity="0.50">
+    <g class="gm">
+      <g transform="rotate(0.000)">
+        <path d="M 25.92 -2.53 L 28.94 -1.91 L 31.42 -1.09 L 31.42 1.09 L 28.94 1.91 L 25.92 2.53 Q 25.38 4.02 25.43 5.60 L 25.43 5.60 L 28.11 7.12 L 30.22 8.68 L 29.54 10.74 L 26.93 10.76 L 23.87 10.42 Q 22.89 11.66 22.46 13.19 L 22.46 13.19 L 24.53 15.46 L 26.06 17.59 L 24.78 19.35 L 22.29 18.56 L 19.48 17.28 Q 18.17 18.17 17.28 19.48 L 17.28 19.48 L 18.56 22.29 L 19.35 24.78 L 17.59 26.06 L 15.46 24.53 L 13.19 22.46 Q 11.66 22.89 10.42 23.87 L 10.42 23.87 L 10.76 26.93 L 10.74 29.54 L 8.68 30.22 L 7.12 28.11 L 5.60 25.43 Q 4.02 25.38 2.53 25.92 L 2.53 25.92 L 1.91 28.94 L 1.09 31.42 L -1.09 31.42 L -1.91 28.94 L -2.53 25.92 Q -4.02 25.38 -5.60 25.43 L -5.60 25.43 L -7.12 28.11 L -8.68 30.22 L -10.74 29.54 L -10.76 26.93 L -10.42 23.87 Q -11.66 22.89 -13.19 22.46 L -13.19 22.46 L -15.46 24.53 L -17.59 26.06 L -19.35 24.78 L -18.56 22.29 L -17.28 19.48 Q -18.17 18.17 -19.48 17.28 L -19.48 17.28 L -22.29 18.56 L -24.78 19.35 L -26.06 17.59 L -24.53 15.46 L -22.46 13.19 Q -22.89 11.66 -23.87 10.42 L -23.87 10.42 L -26.93 10.76 L -29.54 10.74 L -30.22 8.68 L -28.11 7.12 L -25.43 5.60 Q -25.38 4.02 -25.92 2.53 L -25.92 2.53 L -28.94 1.91 L -31.42 1.09 L -31.42 -1.09 L -28.94 -1.91 L -25.92 -2.53 Q -25.38 -4.02 -25.43 -5.60 L -25.43 -5.60 L -28.11 -7.12 L -30.22 -8.68 L -29.54 -10.74 L -26.93 -10.76 L -23.87 -10.42 Q -22.89 -11.66 -22.46 -13.19 L -22.46 -13.19 L -24.53 -15.46 L -26.06 -17.59 L -24.78 -19.35 L -22.29 -18.56 L -19.48 -17.28 Q -18.17 -18.17 -17.28 -19.48 L -17.28 -19.48 L -18.56 -22.29 L -19.35 -24.78 L -17.59 -26.06 L -15.46 -24.53 L -13.19 -22.46 Q -11.66 -22.89 -10.42 -23.87 L -10.42 -23.87 L -10.76 -26.93 L -10.74 -29.54 L -8.68 -30.22 L -7.12 -28.11 L -5.60 -25.43 Q -4.02 -25.38 -2.53 -25.92 L -2.53 -25.92 L -1.91 -28.94 L -1.09 -31.42 L 1.09 -31.42 L 1.91 -28.94 L 2.53 -25.92 Q 4.02 -25.38 5.60 -25.43 L 5.60 -25.43 L 7.12 -28.11 L 8.68 -30.22 L 10.74 -29.54 L 10.76 -26.93 L 10.42 -23.87 Q 11.66 -22.89 13.19 -22.46 L 13.19 -22.46 L 15.46 -24.53 L 17.59 -26.06 L 19.35 -24.78 L 18.56 -22.29 L 17.28 -19.48 Q 18.17 -18.17 19.48 -17.28 L 19.48 -17.28 L 22.29 -18.56 L 24.78 -19.35 L 26.06 -17.59 L 24.53 -15.46 L 22.46 -13.19 Q 22.89 -11.66 23.87 -10.42 L 23.87 -10.42 L 26.93 -10.76 L 29.54 -10.74 L 30.22 -8.68 L 28.11 -7.12 L 25.43 -5.60 Q 25.38 -4.02 25.92 -2.53 Z" fill="url(#Agent_Memory_Hub_metal)" stroke="#ff2e3d" stroke-opacity="0.86" stroke-width="1.35" />
+        <path d="M 16.91 5.71 A 17.84 17.84 0 0 1 13.40 11.78 L 9.61 8.45 A 12.80 12.80 0 0 0 12.13 4.10 Z" fill="#06070a" fill-opacity="0.9" stroke="#ff3a49" stroke-width="0.9" />
+      <path d="M 3.50 17.50 A 17.84 17.84 0 0 1 -3.50 17.50 L -2.51 12.55 A 12.80 12.80 0 0 0 2.51 12.55 Z" fill="#06070a" fill-opacity="0.9" stroke="#ff3a49" stroke-width="0.9" />
+      <path d="M -13.40 11.78 A 17.84 17.84 0 0 1 -16.91 5.71 L -12.13 4.10 A 12.80 12.80 0 0 0 -9.61 8.45 Z" fill="#06070a" fill-opacity="0.9" stroke="#ff3a49" stroke-width="0.9" />
+      <path d="M -16.91 -5.71 A 17.84 17.84 0 0 1 -13.40 -11.78 L -9.61 -8.45 A 12.80 12.80 0 0 0 -12.13 -4.10 Z" fill="#06070a" fill-opacity="0.9" stroke="#ff3a49" stroke-width="0.9" />
+      <path d="M -3.50 -17.50 A 17.84 17.84 0 0 1 3.50 -17.50 L 2.51 -12.55 A 12.80 12.80 0 0 0 -2.51 -12.55 Z" fill="#06070a" fill-opacity="0.9" stroke="#ff3a49" stroke-width="0.9" />
+      <path d="M 13.40 -11.78 A 17.84 17.84 0 0 1 16.91 -5.71 L 12.13 -4.10 A 12.80 12.80 0 0 0 9.61 -8.45 Z" fill="#06070a" fill-opacity="0.9" stroke="#ff3a49" stroke-width="0.9" />
+        <circle r="29.00" fill="none" stroke="#c0cee6" stroke-opacity="0.2" stroke-width="0.7" stroke-dasharray="3 3" />
+        <circle r="22.99" fill="none" stroke="#ff1e2d" stroke-opacity="0.88" stroke-width="1.2" />
+        <path d="M 20.0 0.0 L 24.0 0.0 M 21.2 5.7 L 23.1 6.2 M 17.3 10.0 L 20.7 12.0 M 15.5 15.5 L 16.9 16.9 M 10.0 17.3 L 12.0 20.7 M 5.7 21.2 L 6.2 23.1 M 0.0 20.0 L 0.0 24.0 M -5.7 21.2 L -6.2 23.1 M -10.0 17.3 L -12.0 20.7 M -15.5 15.5 L -16.9 16.9 M -17.3 10.0 L -20.7 12.0 M -21.2 5.7 L -23.1 6.2 M -20.0 0.0 L -24.0 0.0 M -21.2 -5.7 L -23.1 -6.2 M -17.3 -10.0 L -20.7 -12.0 M -15.5 -15.5 L -16.9 -16.9 M -10.0 -17.3 L -12.0 -20.7 M -5.7 -21.2 L -6.2 -23.1 M -0.0 -20.0 L -0.0 -24.0 M 5.7 -21.2 L 6.2 -23.1 M 10.0 -17.3 L 12.0 -20.7 M 15.5 -15.5 L 16.9 -16.9 M 17.3 -10.0 L 20.7 -12.0 M 21.2 -5.7 L 23.1 -6.2" stroke="#c3d2eb" stroke-opacity="0.34" stroke-width="0.65" fill="none" />
+        <path d="M 6.04 -1.19 L 7.47 -0.99 L 8.70 -0.60 L 8.70 0.60 L 7.47 0.99 L 6.04 1.19 Q 5.68 1.85 5.58 2.58 L 5.58 2.58 L 6.63 3.59 L 7.39 4.62 L 6.68 5.60 L 5.46 5.20 L 4.18 4.51 Q 3.51 4.83 3.00 5.37 L 3.00 5.37 L 3.25 6.80 L 3.26 8.08 L 2.11 8.46 L 1.37 7.42 L 0.73 6.11 Q 0.00 5.97 -0.73 6.11 L -0.73 6.11 L -1.37 7.42 L -2.11 8.46 L -3.26 8.08 L -3.25 6.80 L -3.00 5.37 Q -3.51 4.83 -4.18 4.51 L -4.18 4.51 L -5.46 5.20 L -6.68 5.60 L -7.39 4.62 L -6.63 3.59 L -5.58 2.58 Q -5.68 1.85 -6.04 1.19 L -6.04 1.19 L -7.47 0.99 L -8.70 0.60 L -8.70 -0.60 L -7.47 -0.99 L -6.04 -1.19 Q -5.68 -1.85 -5.58 -2.58 L -5.58 -2.58 L -6.63 -3.59 L -7.39 -4.62 L -6.68 -5.60 L -5.46 -5.20 L -4.18 -4.51 Q -3.51 -4.83 -3.00 -5.37 L -3.00 -5.37 L -3.25 -6.80 L -3.26 -8.08 L -2.11 -8.46 L -1.37 -7.42 L -0.73 -6.11 Q -0.00 -5.97 0.73 -6.11 L 0.73 -6.11 L 1.37 -7.42 L 2.11 -8.46 L 3.26 -8.08 L 3.25 -6.80 L 3.00 -5.37 Q 3.51 -4.83 4.18 -4.51 L 4.18 -4.51 L 5.46 -5.20 L 6.68 -5.60 L 7.39 -4.62 L 6.63 -3.59 L 5.58 -2.58 Q 5.68 -1.85 6.04 -1.19 Z" fill="#222733" stroke="#ff4a57" stroke-opacity="0.72" stroke-width="0.9" />
+        <circle r="10.00" fill="url(#Agent_Memory_Hub_hub)" stroke="#c3d2ec" stroke-opacity="0.44" stroke-width="0.95" />
+        
+        <circle r="4.80" fill="#08090d" />
+        <circle r="3.00" fill="url(#Agent_Memory_Hub_ruby)" />
+        <circle cx="-0.90" cy="-0.90" r="0.80" fill="#ffffff" fill-opacity="0.75" />
+      </g>
+    </g>
+  </g>
+    <g opacity="0.45"><g transform="translate(516.00, 118.00) rotate(-122.00)">
+    <rect x="12" y="-1.00" width="22.40" height="6.40" rx="3.5" fill="#000000" fill-opacity="0.45" />
+    <rect x="12" y="-3.20" width="22.40" height="6.40" rx="3.5" fill="#1b1f29" fill-opacity="0.88" stroke="#9aa8c2" stroke-opacity="0.34" stroke-width="0.9" />
+    
+    <circle cx="18" cy="0" r="2.7" fill="#12151c" stroke="#c0cee6" stroke-opacity="0.52" stroke-width="0.65" />
+    <line x1="16.2" y1="0" x2="19.8" y2="0" stroke="#06070a" stroke-width="0.75" />
+    <circle cx="28.40" cy="0" r="2.7" fill="#12151c" stroke="#c0cee6" stroke-opacity="0.52" stroke-width="0.65" />
+    <line x1="26.60" y1="0" x2="30.20" y2="0" stroke="#06070a" stroke-width="0.75" />
+  </g></g>
+    <rect class="sweep" x="0" y="0" width="160" height="204" fill="url(#sw_Agent_Memory_Hub)" />
+    <rect x="0" y="0" width="4" height="204" fill="#ff1e2d" />
+    <rect x="124" y="0" width="7" height="3.5" fill="#ff1e2d" fill-opacity="0.72" /> <rect x="135" y="0" width="7" height="3.5" fill="#ff1e2d" fill-opacity="0.72" /> <rect x="146" y="0" width="7" height="3.5" fill="#ff1e2d" fill-opacity="0.72" /> <rect x="157" y="0" width="7" height="3.5" fill="#ff1e2d" fill-opacity="0.72" /> <rect x="168" y="0" width="7" height="3.5" fill="#ff1e2d" fill-opacity="0.72" /> <rect x="179" y="0" width="7" height="3.5" fill="#ff1e2d" fill-opacity="0.72" />
+    <polygon points="26,18 90,18 98,28 90,38 26,38" fill="#ff1e2d" />
+    <text x="58" y="32" text-anchor="middle" class="code">MOD-01</text>
+    <g><rect x="472" y="18" width="86" height="20" rx="2" fill="#240a0e" stroke="#ff1e2d" stroke-width="1" /><circle cx="483" cy="28" r="2.8" fill="#ff1e2d" class="dot" /><text x="520" y="32" text-anchor="middle" class="live">LIVE DEMO</text></g>
+    <text x="26" y="75" class="title">Agent-Memory-Hub</text>
+    <text x="26" y="100" class="desc">本机运行的 Agent 资产管理、项目知识组织与多客户</text>
+    <text x="26" y="120" class="desc">端分发工作台。</text>
+    <rect x="26" y="134" width="92" height="21" rx="2" fill="#1a0c10" stroke="#6e1b24" stroke-width="1" /><text x="35" y="148.5" class="tag">Local-First</text>
+    <rect x="126" y="134" width="58" height="21" rx="2" fill="#1a0c10" stroke="#6e1b24" stroke-width="1" /><text x="135" y="148.5" class="tag">Skills</text>
+    <rect x="192" y="134" width="38" height="21" rx="2" fill="#1a0c10" stroke="#6e1b24" stroke-width="1" /><text x="201" y="148.5" class="tag">MCP</text>
+    <line x1="26" y1="164" x2="558" y2="164" stroke="#252a36" stroke-dasharray="4 4" stroke-width="1" />
+    <circle cx="32" cy="182" r="4.2" fill="#6c8ebf" />
+    <text x="44" y="186" class="meta-r">Python</text>
+    <text x="128" y="186" class="stat">★ 0   ⑂ 0</text>
+    <text x="558" y="186" text-anchor="end" class="cta">OPEN REPO →</text>
+    <g><circle cx="10" cy="10" r="3.4" fill="#3a4254" stroke="#0c0e14" stroke-width="0.9" /><circle cx="9.3" cy="9.3" r="1.2" fill="#b7c2d6" fill-opacity="0.65" /></g>
+    <g><circle cx="560" cy="10" r="3.4" fill="#3a4254" stroke="#0c0e14" stroke-width="0.9" /><circle cx="559.3" cy="9.3" r="1.2" fill="#b7c2d6" fill-opacity="0.65" /></g>
+    <g><circle cx="24" cy="194" r="3.4" fill="#3a4254" stroke="#0c0e14" stroke-width="0.9" /><circle cx="23.3" cy="193.3" r="1.2" fill="#b7c2d6" fill-opacity="0.65" /></g>
+    <g><circle cx="574" cy="194" r="3.4" fill="#3a4254" stroke="#0c0e14" stroke-width="0.9" /><circle cx="573.3" cy="193.3" r="1.2" fill="#b7c2d6" fill-opacity="0.65" /></g>
+  </g>
+  <polygon points="0.5,0.5 563.5,0.5 583.5,20.5 583.5,203.5 20.5,203.5 0.5,183.5" fill="none" stroke="#ff1e2d" stroke-opacity="0.62" stroke-width="1.3" />
+</svg>
