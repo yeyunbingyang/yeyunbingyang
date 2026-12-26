@@ -63,7 +63,11 @@ I'm **yeyunby** — 专注于 **AI 工作台、设计系统与本机效率工具
 </p>
 
 <!-- RECENT_ACTIVITY:START -->
-- 升级为纯红黑 CNC 精密齿轮重装主页（推送仓库并运行 GitHub Actions 后将自动同步最新公开动态与装甲卡实时 Stars/Forks）
+- `2026-12-20` 推送代码至 [yeyunbingyang/OpenSourceHub](https://github.com/yeyunbingyang/OpenSourceHub)
+- `2026-12-21` 推送代码至 [yeyunbingyang/OpenSourceHub](https://github.com/yeyunbingyang/OpenSourceHub)
+- `2026-12-20` 推送代码至 [yeyunbingyang/yeyunby-designforge](https://github.com/yeyunbingyang/yeyunby-designforge)
+- `2026-12-19` 推送代码至 [yeyunbingyang/OpenSourceHub](https://github.com/yeyunbingyang/OpenSourceHub)
+- `2026-12-18` 推送代码至 [yeyunbingyang/OpenSourceHub](https://github.com/yeyunbingyang/OpenSourceHub)
 <!-- RECENT_ACTIVITY:END -->
 
 <p align="center">
