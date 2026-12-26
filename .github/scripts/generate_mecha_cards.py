@@ -38,13 +38,13 @@ PAL = {
     "stripe": "rgba(255,255,255,0.018)",
     "line": "#252a36",
     "red": "#ff1e2d",
-    "red_hi": "#ff4a57",
+    "red_hi": "#ff727d",
     "red_soft": "#240a0e",
-    "ink": "#f3f5f9",
-    "muted": "#9099aa",
-    "tag_bg": "#1a0c10",
-    "tag_bd": "#6e1b24",
-    "tag_fg": "#ff6b76",
+    "ink": "#ffffff",
+    "muted": "#cbd4e3",
+    "tag_bg": "#240d12",
+    "tag_bd": "#8f212d",
+    "tag_fg": "#ff8a93",
     "sweep_op": "0.14",
 }
 
@@ -91,10 +91,10 @@ def render_tags(tags: list[str], x0: int, y: int) -> str:
     parts = []
     x = x0
     for tag in tags[:4]:
-        tw = int(sum(10.5 if ord(c) > 127 else 6.8 for c in tag) + 18)
+        tw = int(sum(11.8 if ord(c) > 127 else 7.6 for c in tag) + 20)
         parts.append(
-            f'<rect x="{x}" y="{y}" width="{tw}" height="21" rx="2" fill="{PAL["tag_bg"]}" stroke="{PAL["tag_bd"]}" stroke-width="1" />'
-            f'<text x="{x + 9}" y="{y + 14.5}" class="tag">{escape(tag)}</text>'
+            f'<rect x="{x}" y="{y}" width="{tw}" height="23" rx="2" fill="{PAL["tag_bg"]}" stroke="{PAL["tag_bd"]}" stroke-width="1" />'
+            f'<text x="{x + 10}" y="{y + 15.8}" class="tag">{escape(tag)}</text>'
         )
         x += tw + 8
     return "\n    ".join(parts)
@@ -377,9 +377,9 @@ def render_banner_svg() -> str:
   </defs>
   <style>
     .title {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 64px; font-weight: 900; letter-spacing: -1.5px; fill: #f3f5f9; }}
-    .subtitle {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 20px; font-weight: 500; fill: #b4bccb; letter-spacing: 0.6px; }}
-    .meta {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; fill: #ff4a57; letter-spacing: 1.4px; }}
-    .muted {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; fill: #8b94a6; letter-spacing: 1px; }}
+    .subtitle {{ font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 21px; font-weight: 600; fill: #d6dfec; letter-spacing: 0.6px; }}
+    .meta {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 14.5px; font-weight: 700; fill: #ff727d; letter-spacing: 1.2px; }}
+    .muted {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 13.5px; fill: #bcc6d8; letter-spacing: 0.9px; }}
     .rm {{ animation: cw {dur_m:.3f}s linear infinite; }}
     .ra {{ animation: ccw {dur_a:.3f}s linear infinite; }}
     .rb {{ animation: ccw {dur_b:.3f}s linear infinite; }}
@@ -464,8 +464,8 @@ def render_pages_cta_svg() -> str:
     </clipPath>
   </defs>
   <style>
-    .label {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 20px; font-weight: 800; fill: #f3f5f9; }}
-    .sub {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; fill: #ff4a57; letter-spacing: 0.5px; }}
+    .label {{ font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 21px; font-weight: 800; fill: #ffffff; }}
+    .sub {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 14px; font-weight: 600; fill: #ff7a84; letter-spacing: 0.4px; }}
     .cm1 {{ animation: cw 16s linear infinite; }}
     .cm2 {{ animation: ccw {16.0 * 12.0 / 18.0:.3f}s linear infinite; }}
     .shine {{ animation: glide 6s ease-in-out infinite; }}
@@ -506,9 +506,9 @@ def render_section_svg(sec: dict) -> str:
     sub = escape(sec["subtitle"])
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 46" width="1200" height="46" role="img" aria-label="{title}">
   <style>
-    .t {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 18px; font-weight: 800; fill: #f3f5f9; }}
-    .s {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; fill: #9099aa; letter-spacing: 1.4px; }}
-    .n {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; font-weight: 800; fill: #ffffff; }}
+    .t {{ font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 19px; font-weight: 800; fill: #ffffff; }}
+    .s {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 12.5px; font-weight: 600; fill: #bcc6d8; letter-spacing: 1.2px; }}
+    .n {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 13.5px; font-weight: 800; fill: #ffffff; }}
   </style>
   <polygon points="0,0 1188,0 1200,12 1200,46 12,46 0,34" fill="#11141c" stroke="#303647" stroke-width="1.1" />
   <polygon points="0,0 56,0 68,23 56,46 12,46 0,34" fill="#ff1e2d" />
@@ -539,10 +539,10 @@ def render_card_svg(card: dict) -> str:
     forks = int(card.get("forks", 0))
     delay = float(card.get("delay", 0))
 
-    desc_lines = wrap_text(card["desc"], max_units=45.0 if not card.get("wide") else 80.0, max_lines=2)
+    desc_lines = wrap_text(card["desc"], max_units=40.0 if not card.get("wide") else 78.0, max_lines=2)
     desc_y0 = 100 if not card.get("wide") else 96
     desc_svg = "\n    ".join(
-        f'<text x="26" y="{desc_y0 + i * 20}" class="desc">{escape(line)}</text>'
+        f'<text x="26" y="{desc_y0 + i * 21}" class="desc">{escape(line)}</text>'
         for i, line in enumerate(desc_lines)
     )
 
@@ -588,13 +588,13 @@ def render_card_svg(card: dict) -> str:
     </clipPath>
   </defs>
   <style>
-    .code {{ font-family: ui-monospace, Consolas, monospace; font-size: 11px; font-weight: 800; fill: #fff; letter-spacing: 0.8px; }}
-    .meta-r {{ font-family: ui-monospace, Consolas, monospace; font-size: 11px; fill: {PAL['muted']}; letter-spacing: 0.9px; }}
-    .title {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 26px; font-weight: 800; fill: {PAL['ink']}; }}
-    .desc {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 14px; fill: {PAL['muted']}; }}
-    .tag {{ font-family: ui-monospace, Consolas, monospace; font-size: 10.5px; fill: {PAL['tag_fg']}; }}
-    .stat {{ font-family: ui-monospace, Consolas, monospace; font-size: 12px; fill: {PAL['ink']}; }}
-    .cta {{ font-family: ui-monospace, Consolas, monospace; font-size: 12px; font-weight: 700; fill: {PAL['red_hi']}; letter-spacing: 0.8px; }}
+    .code {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 12.5px; font-weight: 800; fill: #fff; letter-spacing: 0.6px; }}
+    .meta-r {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 12.5px; font-weight: 600; fill: {PAL['muted']}; letter-spacing: 0.7px; }}
+    .title {{ font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 26px; font-weight: 800; fill: {PAL['ink']}; }}
+    .desc {{ font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 15px; fill: {PAL['muted']}; }}
+    .tag {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 12px; font-weight: 600; fill: {PAL['tag_fg']}; }}
+    .stat {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 13.5px; font-weight: 700; fill: {PAL['ink']}; }}
+    .cta {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 13.5px; font-weight: 700; fill: {PAL['red_hi']}; letter-spacing: 0.6px; }}
     .sweep {{ animation: mv 9s ease-in-out {delay:.1f}s infinite; }}
     .wgm {{ animation: cw 22s linear infinite; }}
     .wga {{ animation: ccw {22.0 * 14.0 / 22.0:.3f}s linear infinite; }}
@@ -650,9 +650,9 @@ def render_card_svg(card: dict) -> str:
     br = svg_bridge(gx, gy, sx, sy, 3.2)
 
     top_right = (
-        f'<g><rect x="472" y="18" width="86" height="20" rx="2" fill="{PAL["red_soft"]}" stroke="#ff1e2d" stroke-width="1" />'
-        f'<circle cx="483" cy="28" r="2.8" fill="#ff1e2d" class="dot" />'
-        f'<text x="520" y="32" text-anchor="middle" class="live">{"PORTAL" if is_hub else "LIVE DEMO"}</text></g>'
+        f'<g><rect x="460" y="17" width="98" height="22" rx="2" fill="{PAL["red_soft"]}" stroke="#ff1e2d" stroke-width="1" />'
+        f'<circle cx="472" cy="28" r="2.8" fill="#ff1e2d" class="dot" />'
+        f'<text x="514" y="32" text-anchor="middle" class="live">{"PORTAL" if is_hub else "LIVE DEMO"}</text></g>'
         if has_demo
         else f'<text x="558" y="32" text-anchor="end" class="meta-r">{escape(lang.upper())}</text>'
     )
@@ -688,14 +688,14 @@ def render_card_svg(card: dict) -> str:
     </clipPath>
   </defs>
   <style>
-    .code {{ font-family: ui-monospace, Consolas, monospace; font-size: 11px; font-weight: 800; fill: #fff; letter-spacing: 0.8px; }}
-    .live {{ font-family: ui-monospace, Consolas, monospace; font-size: 9.8px; font-weight: 800; fill: #ff5a66; letter-spacing: 0.5px; }}
-    .meta-r {{ font-family: ui-monospace, Consolas, monospace; font-size: 11px; fill: {PAL['muted']}; letter-spacing: 0.9px; }}
-    .title {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 21.5px; font-weight: 800; fill: {PAL['ink']}; }}
-    .desc {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: {PAL['muted']}; }}
-    .tag {{ font-family: ui-monospace, Consolas, monospace; font-size: 10.5px; fill: {PAL['tag_fg']}; }}
-    .stat {{ font-family: ui-monospace, Consolas, monospace; font-size: 11.8px; fill: {PAL['ink']}; }}
-    .cta {{ font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; font-weight: 700; fill: {PAL['red_hi']}; letter-spacing: 0.7px; }}
+    .code {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 12.5px; font-weight: 800; fill: #fff; letter-spacing: 0.6px; }}
+    .live {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 11.5px; font-weight: 800; fill: #ff8a93; letter-spacing: 0.4px; }}
+    .meta-r {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 12.5px; font-weight: 600; fill: {PAL['muted']}; letter-spacing: 0.7px; }}
+    .title {{ font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 23px; font-weight: 800; fill: {PAL['ink']}; }}
+    .desc {{ font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 14.5px; fill: {PAL['muted']}; }}
+    .tag {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 12px; font-weight: 600; fill: {PAL['tag_fg']}; }}
+    .stat {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: {PAL['ink']}; }}
+    .cta {{ font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: {PAL['red_hi']}; letter-spacing: 0.6px; }}
     .sweep {{ animation: mv 8.5s ease-in-out {delay:.1f}s infinite; }}
     .dot {{ animation: blink 1.6s ease-in-out infinite; }}
     .gm {{ animation: cw 24s linear infinite; }}

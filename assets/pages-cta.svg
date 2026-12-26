@@ -30,8 +30,8 @@
     </clipPath>
   </defs>
   <style>
-    .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 20px; font-weight: 800; fill: #f3f5f9; }
-    .sub { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; fill: #ff4a57; letter-spacing: 0.5px; }
+    .label { font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 21px; font-weight: 800; fill: #ffffff; }
+    .sub { font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 14px; font-weight: 600; fill: #ff7a84; letter-spacing: 0.4px; }
     .cm1 { animation: cw 16s linear infinite; }
     .cm2 { animation: ccw 10.667s linear infinite; }
     .shine { animation: glide 6s ease-in-out infinite; }
