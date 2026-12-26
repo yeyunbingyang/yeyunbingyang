@@ -124,7 +124,7 @@
     <line x1="26" y1="164" x2="558" y2="164" stroke="#252a36" stroke-dasharray="4 4" stroke-width="1" />
     <circle cx="32" cy="182" r="4.2" fill="#ff4a57" />
     <text x="44" y="186" class="meta-r">HTML</text>
-    <text x="128" y="186" class="stat">★ 0   ⑂ 0</text>
+    <text x="128" y="186" class="stat">★ 1   ⑂ 0</text>
     <text x="558" y="186" text-anchor="end" class="cta">OPEN REPO →</text>
     <g><circle cx="10" cy="10" r="3.4" fill="#3a4254" stroke="#0c0e14" stroke-width="0.9" /><circle cx="9.3" cy="9.3" r="1.2" fill="#b7c2d6" fill-opacity="0.65" /></g>
     <g><circle cx="560" cy="10" r="3.4" fill="#3a4254" stroke="#0c0e14" stroke-width="0.9" /><circle cx="559.3" cy="9.3" r="1.2" fill="#b7c2d6" fill-opacity="0.65" /></g>
