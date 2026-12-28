@@ -63,11 +63,11 @@ I'm **yeyunby** — 专注于 **AI 工作台、设计系统与本机效率工具
 </p>
 
 <!-- RECENT_ACTIVITY:START -->
+- `2026-12-26` 推送代码至 [yeyunbingyang/yeyunbingyang.github.io](https://github.com/yeyunbingyang/yeyunbingyang.github.io)
+- `2026-12-26` 推送代码至 [yeyunbingyang/yeyunbingyang](https://github.com/yeyunbingyang/yeyunbingyang)
 - `2026-12-20` 推送代码至 [yeyunbingyang/OpenSourceHub](https://github.com/yeyunbingyang/OpenSourceHub)
 - `2026-12-21` 推送代码至 [yeyunbingyang/OpenSourceHub](https://github.com/yeyunbingyang/OpenSourceHub)
 - `2026-12-20` 推送代码至 [yeyunbingyang/yeyunby-designforge](https://github.com/yeyunbingyang/yeyunby-designforge)
-- `2026-12-19` 推送代码至 [yeyunbingyang/OpenSourceHub](https://github.com/yeyunbingyang/OpenSourceHub)
-- `2026-12-18` 推送代码至 [yeyunbingyang/OpenSourceHub](https://github.com/yeyunbingyang/OpenSourceHub)
 <!-- RECENT_ACTIVITY:END -->
 
 <p align="center">
